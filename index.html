@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Guess the Score!</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    />
+</head>
+
+<body>
+    <header class="score">
+        <p class="score__info">Score</p>
+        <h2
+            class="score__number"
+            aria-live="polite"
+        >129</h2>
+    </header>
+
+    <main>
+        <section class="quiz">
+            <h1 class="quiz__header">Guess the score</h1>
+            <div class="quiz__content">
+                <div class="quiz__teams">
+                    <img
+                    class="quiz__team"
+                    src="assets/images/napoli-logo.png"
+                    alt="first-team"
+                    />
+                    <p role="separator" class="quiz__separator">VS</p>
+                    <img
+                    class="quiz__team"
+                    src="assets/images/barcelona-logo.png"
+                    alt="second-team"
+                    />
+                </div>
+
+                <input
+                    class="quiz__input"
+                    type="number"
+                    min="0"
+                    max="10"
+                    aria-label="Enter a score for the first team"
+                    required
+                />
+
+                <input
+                    class="quiz__input"
+                    type="number"
+                    min="0"
+                    max="10"
+                    aria-label="Enter a score for the second team"
+                    required
+                />
+                <button
+                    class="quiz__submit"
+                    type="button"
+                >Submit</button>
+            </div>
+        </section>
+    </main>
+
+    <section class="details">
+        <img
+            class="details__image"
+            src=""
+            alt="Image related to the game"
+        />
+
+        <div class="details__date">
+            <p
+                class="details__label"
+                aria-live="polite"
+            >
+                Date:
+            </p>
+            <h3 class="details__field">1/4/1984</h3>
+        </div>
+
+        <div class="details__competition">
+            <p
+                class="details__label"
+                aria-live="polite"
+            >
+                Competition:
+            </p>
+            <h3 class="details__competition">UEFA Champions League</h3>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h4 class="footer__header">
+            &bullet; Guess the Score - 2026 &copy;
+        </h4>
+    </footer>
+</body>
+
+</html>
